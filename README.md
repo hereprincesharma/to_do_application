@@ -7,19 +7,19 @@ A simple and interactive To-Do Application built using **HTML**, **CSS**, and **
 ## 📸 Screenshot
 
 ### Home Page
-![Home Page](screenshots/screenshot-1.png)
+![Home Page](screenshot/screenshot-1.png)
 
 ### Add Task
-![Add Task](screenshots/screenshot-2.png)
+![Add Task](screenshot/screenshot-2.png)
 
 ### Completed Tasks
-![Completed Tasks](screenshots/screenshot-3.png)
+![Completed Tasks](screenshot/screenshot-3.png)
 
 ### Delete Task
-![Delete Task](screenshots/screenshot-4.png)
+![Delete Task](screenshot/screenshot-4.png)
 
 ### Final View
-![Final View](screenshots/screenshot-5.png)
+![Final View](screenshot/screenshot-5.png)
 
 
 ## 📖 Description
@@ -123,6 +123,4 @@ This project was created to practice:
 ## 👨‍💻 Author
 github : https://github.com/hereprincesharma
 
-**Prince Sharma**
 
-GitHub: https://github.com/your-username
